@@ -1,0 +1,214 @@
+================================================================================
+PROJECT A RESULTS (Weather.py)
+================================================================================
+
+--------------------------------------------------------------------------------
+FILE: eda_summary.csv
+PATH: /kaggle/working/project_weather/results/eda_summary.csv
+--------------------------------------------------------------------------------
+   City Start_Time            End_Time  Total_Hourly_Rows  Complete_Hourly_Rows  Temperature_C_Mean  Temperature_C_Std  Temperature_C_Min  Temperature_C_Max  Humidity_pct_Mean  Humidity_pct_Std  Humidity_pct_Min  Humidity_pct_Max  Precipitation_mm_Mean  Precipitation_mm_Std  Precipitation_mm_Min  Precipitation_mm_Max  Wind_Speed_kmh_Mean  Wind_Speed_kmh_Std  Wind_Speed_kmh_Min  Wind_Speed_kmh_Max
+Phoenix 2024-01-01 2024-05-18 19:00:00               3332                  3332           11.692333           3.610871           1.230584          25.274992          60.003270          3.159467         50.286612         70.193656               6.642677              1.324260              3.039389              9.441010            15.007198            1.602211            9.455258           20.256029
+Houston 2024-01-01 2024-05-18 19:00:00               3332                  3332           14.942440           2.658877           5.460722          23.942928          59.990184          3.273433         48.951376         73.119992               4.996860              0.552180              2.995636              7.170983            15.000877            1.604945            9.923185           20.978606
+Chicago 2024-01-01 2024-05-18 19:00:00               3332                  3332           15.003190           2.690258           5.481362          23.484763          60.091420          3.222255         48.415678         72.231257               5.008691              0.545069              3.029614              6.979005            15.004022            1.626129            9.151020           20.546614
+
+
+--------------------------------------------------------------------------------
+FILE: adf_results.csv
+PATH: /kaggle/working/project_weather/results/adf_results.csv
+--------------------------------------------------------------------------------
+   City         Variable      Series_Type  ADF_Statistic      P_Value  Stationary_At_5pct
+Phoenix    Temperature_C         Original      -2.130747 2.323321e-01               False
+Phoenix    Temperature_C First_Difference     -15.256158 4.932311e-28                True
+Phoenix     Humidity_pct         Original     -32.098013 0.000000e+00                True
+Phoenix     Humidity_pct First_Difference     -15.937613 7.604263e-29                True
+Phoenix Precipitation_mm         Original      -1.242723 6.549530e-01               False
+Phoenix Precipitation_mm First_Difference     -16.583245 1.826240e-29                True
+Phoenix   Wind_Speed_kmh         Original     -46.575936 0.000000e+00                True
+Phoenix   Wind_Speed_kmh First_Difference     -15.348893 3.743390e-28                True
+Houston    Temperature_C         Original     -46.134302 0.000000e+00                True
+Houston    Temperature_C First_Difference     -16.417056 2.551315e-29                True
+Houston     Humidity_pct         Original     -46.856689 0.000000e+00                True
+Houston     Humidity_pct First_Difference     -15.830502 9.956382e-29                True
+Houston Precipitation_mm         Original     -10.763174 2.490701e-19                True
+Houston Precipitation_mm First_Difference     -15.642727 1.632683e-28                True
+Houston   Wind_Speed_kmh         Original     -20.287406 0.000000e+00                True
+Houston   Wind_Speed_kmh First_Difference     -15.604128 1.813688e-28                True
+Chicago    Temperature_C         Original     -48.555383 0.000000e+00                True
+Chicago    Temperature_C First_Difference     -15.519968 2.290264e-28                True
+Chicago     Humidity_pct         Original     -44.659941 0.000000e+00                True
+Chicago     Humidity_pct First_Difference     -16.004895 6.450430e-29                True
+Chicago Precipitation_mm         Original     -46.217736 0.000000e+00                True
+Chicago Precipitation_mm First_Difference     -15.471900 2.623245e-28                True
+Chicago   Wind_Speed_kmh         Original     -31.850369 0.000000e+00                True
+Chicago   Wind_Speed_kmh First_Difference     -16.098348 5.163739e-29                True
+
+
+--------------------------------------------------------------------------------
+FILE: validation_model_selection.csv
+PATH: /kaggle/working/project_weather/results/validation_model_selection.csv
+--------------------------------------------------------------------------------
+  Run_ID    City  Horizon Selected_Model  Ridge_Val_RMSE  MLP_Val_RMSE  Persistence_Val_RMSE
+fe358abb Phoenix        1          Ridge        2.797372      5.574276              3.802262
+fe358abb Phoenix        6          Ridge        2.803042      4.550647              3.882751
+fe358abb Phoenix       24          Ridge        2.898856      4.410407              3.978787
+fe358abb Houston        1          Ridge        2.747359      5.109034              3.951755
+fe358abb Houston        6          Ridge        2.733120      4.724760              3.870213
+fe358abb Houston       24          Ridge        2.752406      4.996688              3.976863
+fe358abb Chicago        1          Ridge        2.560034      4.900373              3.521569
+fe358abb Chicago        6          Ridge        2.553014      4.861071              3.555188
+fe358abb Chicago       24          Ridge        2.569561      4.702678              3.596111
+
+
+--------------------------------------------------------------------------------
+FILE: metrics_main.csv
+PATH: /kaggle/working/project_weather/results/metrics_main.csv
+--------------------------------------------------------------------------------
+  Run_ID    City  Horizon         Model      MAE     RMSE         R2  Conformal_Q  PICP_90   MPIW_90  Pinball_90
+fe358abb Phoenix        1   Persistence 2.988071 3.708148  -0.873689     6.314462 0.911007 12.628925    0.374214
+fe358abb Phoenix        1 SeasonalNaive 3.224758 3.997711  -1.177741     6.525977 0.896956 13.051954    0.405786
+fe358abb Phoenix        1         Ridge 2.211912 2.762745  -0.040076     4.558125 0.894614  9.116250    0.280464
+fe358abb Phoenix        1           MLP 8.347872 9.805466 -12.101463     8.933183 0.594848 17.866367    1.363426
+fe358abb Phoenix        6   Persistence 3.222020 3.938763  -1.097072     6.424700 0.905213 12.849400    0.389930
+fe358abb Phoenix        6 SeasonalNaive 3.242831 4.012970  -1.176835     6.525977 0.895735 13.051954    0.406728
+fe358abb Phoenix        6         Ridge 2.283609 2.832235  -0.084307     4.593691 0.893365  9.187382    0.287298
+fe358abb Phoenix        6           MLP 6.273569 7.431804  -6.465902     7.515332 0.639810 15.030664    0.950356
+fe358abb Phoenix       24   Persistence 3.220937 3.982167  -1.154583     6.525977 0.900990 13.051954    0.402297
+fe358abb Phoenix       24 SeasonalNaive 3.220937 3.982167  -1.154583     6.525977 0.900990 13.051954    0.402297
+fe358abb Phoenix       24         Ridge 2.495407 3.042161  -0.257444     4.585004 0.883663  9.170007    0.306641
+fe358abb Phoenix       24           MLP 5.716001 7.019779  -5.695316     7.491946 0.698020 14.983891    0.877523
+fe358abb Houston        1   Persistence 3.092130 3.847693  -1.068690     6.528824 0.899297 13.057649    0.397081
+fe358abb Houston        1 SeasonalNaive 2.908190 3.613364  -0.824391     6.481540 0.936768 12.963081    0.377632
+fe358abb Houston        1         Ridge 2.149488 2.671698   0.002600     4.436752 0.889930  8.873504    0.262999
+fe358abb Houston        1           MLP 5.557702 6.782233  -5.427468     8.582470 0.786885 17.164940    0.749486
+fe358abb Houston        6   Persistence 2.954744 3.700417  -0.907705     6.425488 0.919431 12.850977    0.375685
+fe358abb Houston        6 SeasonalNaive 2.912943 3.621348  -0.827049     6.481540 0.936019 12.963081    0.378266
+fe358abb Houston        6         Ridge 2.153334 2.679566  -0.000319     4.453862 0.893365  8.907724    0.265592
+fe358abb Houston        6           MLP 4.883119 6.046628  -4.093734     7.540446 0.786730 15.080892    0.678558
+fe358abb Houston       24   Persistence 2.917264 3.631944  -0.823361     6.520552 0.940594 13.041105    0.380662
+fe358abb Houston       24 SeasonalNaive 2.917264 3.631944  -0.823361     6.520552 0.940594 13.041105    0.380662
+fe358abb Houston       24         Ridge 2.175704 2.706474  -0.012517     4.481205 0.903465  8.962409    0.268075
+fe358abb Houston       24           MLP 6.328594 7.599574  -6.983126     8.332832 0.680693 16.665665    0.904009
+fe358abb Chicago        1   Persistence 3.008135 3.818946  -1.146185     5.939145 0.894614 11.878290    0.403547
+fe358abb Chicago        1 SeasonalNaive 3.089600 3.856554  -1.188664     5.897028 0.866511 11.794057    0.404568
+fe358abb Chicago        1         Ridge 2.122679 2.645279  -0.029730     4.355873 0.889930  8.711747    0.275786
+fe358abb Chicago        1           MLP 5.270314 6.431098  -5.086258     7.933941 0.812646 15.867882    0.701838
+fe358abb Chicago        6   Persistence 2.761534 3.539672  -0.843519     5.974428 0.893365 11.948856    0.377002
+fe358abb Chicago        6 SeasonalNaive 3.105442 3.872682  -1.206710     5.913881 0.864929 11.827762    0.405572
+fe358abb Chicago        6         Ridge 2.148607 2.691517  -0.065899     4.326615 0.888626  8.653230    0.283590
+fe358abb Chicago        6           MLP 5.355980 6.602956  -5.415027     7.834061 0.763033 15.668123    0.758581
+fe358abb Chicago       24   Persistence 3.105439 3.874367  -1.266372     6.151455 0.876238 12.302909    0.402321
+fe358abb Chicago       24 SeasonalNaive 3.105439 3.874367  -1.266372     6.151455 0.876238 12.302909    0.402321
+fe358abb Chicago       24         Ridge 2.129712 2.666102  -0.073206     4.242517 0.886139  8.485033    0.278851
+fe358abb Chicago       24           MLP 4.789268 5.981002  -4.401043     7.664520 0.794554 15.329039    0.660955
+
+
+--------------------------------------------------------------------------------
+FILE: dm_tests.csv
+PATH: /kaggle/working/project_weather/results/dm_tests.csv
+--------------------------------------------------------------------------------
+  Run_ID    City  Horizon Model      Baseline    DM_Stat      P_Value  Significant_At_5pct  Model_Error_Lower
+fe358abb Phoenix        1 Ridge   Persistence  -9.073892 0.000000e+00                 True               True
+fe358abb Phoenix        1 Ridge SeasonalNaive -10.077801 0.000000e+00                 True               True
+fe358abb Phoenix        1   MLP   Persistence  10.969187 0.000000e+00                 True              False
+fe358abb Phoenix        1   MLP SeasonalNaive  10.417662 0.000000e+00                 True              False
+fe358abb Phoenix        6 Ridge   Persistence  -8.531555 0.000000e+00                 True               True
+fe358abb Phoenix        6 Ridge SeasonalNaive  -9.469256 0.000000e+00                 True               True
+fe358abb Phoenix        6   MLP   Persistence  10.183982 0.000000e+00                 True              False
+fe358abb Phoenix        6   MLP SeasonalNaive   9.696929 0.000000e+00                 True              False
+fe358abb Phoenix       24 Ridge   Persistence  -7.368333 1.727507e-13                 True               True
+fe358abb Phoenix       24 Ridge SeasonalNaive  -7.368333 1.727507e-13                 True               True
+fe358abb Phoenix       24   MLP   Persistence   6.824735 8.808732e-12                 True              False
+fe358abb Phoenix       24   MLP SeasonalNaive   6.824735 8.808732e-12                 True              False
+fe358abb Houston        1 Ridge   Persistence  -8.798428 0.000000e+00                 True               True
+fe358abb Houston        1 Ridge SeasonalNaive  -8.920204 0.000000e+00                 True               True
+fe358abb Houston        1   MLP   Persistence   9.625562 0.000000e+00                 True              False
+fe358abb Houston        1   MLP SeasonalNaive  10.394172 0.000000e+00                 True              False
+fe358abb Houston        6 Ridge   Persistence  -8.241249 2.220446e-16                 True               True
+fe358abb Houston        6 Ridge SeasonalNaive  -8.962555 0.000000e+00                 True               True
+fe358abb Houston        6   MLP   Persistence   8.739037 0.000000e+00                 True              False
+fe358abb Houston        6   MLP SeasonalNaive   8.242360 2.220446e-16                 True              False
+fe358abb Houston       24 Ridge   Persistence  -8.888105 0.000000e+00                 True               True
+fe358abb Houston       24 Ridge SeasonalNaive  -8.888105 0.000000e+00                 True               True
+fe358abb Houston       24   MLP   Persistence  13.334161 0.000000e+00                 True              False
+fe358abb Houston       24   MLP SeasonalNaive  13.334161 0.000000e+00                 True              False
+fe358abb Chicago        1 Ridge   Persistence  -7.334195 2.231548e-13                 True               True
+fe358abb Chicago        1 Ridge SeasonalNaive  -9.175037 0.000000e+00                 True               True
+fe358abb Chicago        1   MLP   Persistence   6.421296 1.351188e-10                 True              False
+fe358abb Chicago        1   MLP SeasonalNaive   6.390740 1.650851e-10                 True              False
+fe358abb Chicago        6 Ridge   Persistence  -6.722752 1.783240e-11                 True               True
+fe358abb Chicago        6 Ridge SeasonalNaive  -8.992671 0.000000e+00                 True               True
+fe358abb Chicago        6   MLP   Persistence   8.879011 0.000000e+00                 True              False
+fe358abb Chicago        6   MLP SeasonalNaive   8.314989 0.000000e+00                 True              False
+fe358abb Chicago       24 Ridge   Persistence  -8.745414 0.000000e+00                 True               True
+fe358abb Chicago       24 Ridge SeasonalNaive  -8.745414 0.000000e+00                 True               True
+fe358abb Chicago       24   MLP   Persistence   6.804661 1.012879e-11                 True              False
+fe358abb Chicago       24   MLP SeasonalNaive   6.804661 1.012879e-11                 True              False
+
+
+--------------------------------------------------------------------------------
+FILE: ljung_box_results.csv
+PATH: /kaggle/working/project_weather/results/ljung_box_results.csv
+--------------------------------------------------------------------------------
+  Run_ID    City  Horizon         Model  LB_Lag6_Stat  LB_Lag6_PValue  LB_Lag24_Stat  LB_Lag24_PValue  Residual_WhiteNoise_At_5pct
+fe358abb Phoenix        1   Persistence     99.242583    3.610379e-19     113.425462     1.415080e-13                        False
+fe358abb Phoenix        1 SeasonalNaive      8.298808    2.170190e-01     105.096448     4.008465e-12                        False
+fe358abb Phoenix        1         Ridge      6.775516    3.421073e-01      21.541326     6.066226e-01                         True
+fe358abb Phoenix        1           MLP    112.167629    7.165360e-22     140.039356     2.290927e-18                        False
+fe358abb Phoenix        6   Persistence    114.877741    1.936940e-22     135.599005     1.488839e-17                        False
+fe358abb Phoenix        6 SeasonalNaive      8.242680    2.208577e-01     104.485741     5.109584e-12                        False
+fe358abb Phoenix        6         Ridge     10.442857    1.071989e-01      24.070714     4.575597e-01                         True
+fe358abb Phoenix        6           MLP     72.703091    1.139260e-13     142.708808     7.397746e-19                        False
+fe358abb Phoenix       24   Persistence      8.360926    2.128352e-01      93.893462     3.238168e-10                        False
+fe358abb Phoenix       24 SeasonalNaive      8.360926    2.128352e-01      93.893462     3.238168e-10                        False
+fe358abb Phoenix       24         Ridge      8.420883    2.088607e-01      17.285231     8.362446e-01                         True
+fe358abb Phoenix       24           MLP    271.351303    1.114779e-55     742.635042    2.617685e-141                        False
+fe358abb Houston        1   Persistence    111.876024    8.247811e-22     144.650604     3.243288e-19                        False
+fe358abb Houston        1 SeasonalNaive     10.440617    1.072814e-01      92.455429     5.633368e-10                        False
+fe358abb Houston        1         Ridge      5.013720    5.420547e-01      23.533031     4.885429e-01                         True
+fe358abb Houston        1           MLP     22.790413    8.698007e-04      43.067170     9.772971e-03                        False
+fe358abb Houston        6   Persistence     91.279356    1.642935e-17     109.412213     7.141807e-13                        False
+fe358abb Houston        6 SeasonalNaive     10.302506    1.124774e-01      91.251472     8.938384e-10                        False
+fe358abb Houston        6         Ridge      3.481559    7.464215e-01      21.026332     6.371713e-01                         True
+fe358abb Houston        6           MLP      8.471765    2.055366e-01      27.351380     2.883427e-01                         True
+fe358abb Houston       24   Persistence      9.746034    1.357626e-01      84.674011     1.077025e-08                        False
+fe358abb Houston       24 SeasonalNaive      9.746034    1.357626e-01      84.674011     1.077025e-08                        False
+fe358abb Houston       24         Ridge      3.167732    7.875194e-01      19.091954     7.470680e-01                         True
+fe358abb Houston       24           MLP      2.815446    8.316282e-01      27.866372     2.657166e-01                         True
+fe358abb Chicago        1   Persistence    126.340706    7.571966e-25     148.297849     6.856674e-20                        False
+fe358abb Chicago        1 SeasonalNaive      5.770014    4.494402e-01     152.642408     1.068008e-20                        False
+fe358abb Chicago        1         Ridge      5.343042    5.006263e-01      22.026259     5.776994e-01                         True
+fe358abb Chicago        1           MLP    136.064295    6.779187e-27     156.661594     1.897449e-21                        False
+fe358abb Chicago        6   Persistence     91.964704    1.183462e-17     110.618413     4.396778e-13                        False
+fe358abb Chicago        6 SeasonalNaive      5.675120    4.605487e-01     148.325764     6.775434e-20                        False
+fe358abb Chicago        6         Ridge      6.270902    3.935377e-01      22.405553     5.550746e-01                         True
+fe358abb Chicago        6           MLP     76.232182    2.139719e-14      97.041251     9.556067e-11                        False
+fe358abb Chicago       24   Persistence      6.452019    3.745019e-01     138.312141     4.750693e-18                        False
+fe358abb Chicago       24 SeasonalNaive      6.452019    3.745019e-01     138.312141     4.750693e-18                        False
+fe358abb Chicago       24         Ridge      7.811652    2.522295e-01      24.498127     4.334279e-01                         True
+fe358abb Chicago       24           MLP     48.821078    8.096690e-09      79.781452     6.591839e-08                        False
+
+
+--------------------------------------------------------------------------------
+FILE: stratified_metrics.csv
+PATH: /kaggle/working/project_weather/results/stratified_metrics.csv
+--------------------------------------------------------------------------------
+   City       Model Group_Type Group  Samples      MAE     RMSE        R2
+Phoenix       Ridge     Period   Day      216 2.211453 2.748359 -0.053265
+Phoenix       Ridge     Period Night      211 2.212381 2.777394 -0.033969
+Phoenix       Ridge    Weather Rainy      427 2.211912 2.762745 -0.040076
+Phoenix Persistence     Period   Day      216 2.878216 3.642287 -0.849861
+Phoenix Persistence     Period Night      211 3.100528 3.774379 -0.909517
+Phoenix Persistence    Weather Rainy      427 2.988071 3.708148 -0.873689
+Houston       Ridge     Period   Day      216 2.076102 2.580788  0.007678
+Houston       Ridge     Period Night      211 2.224614 2.761664 -0.002449
+Houston       Ridge    Weather Rainy      427 2.149488 2.671698  0.002600
+Houston Persistence     Period   Day      216 2.923626 3.695781 -1.034980
+Houston Persistence     Period Night      211 3.264626 3.997229 -1.100094
+Houston Persistence    Weather Rainy      427 3.092130 3.847693 -1.068690
+Chicago       Ridge     Period   Day      216 2.169190 2.697855 -0.023687
+Chicago       Ridge     Period Night      211 2.075065 2.590352 -0.037284
+Chicago       Ridge    Weather Rainy      427 2.122679 2.645279 -0.029730
+Chicago Persistence     Period   Day      216 3.145226 4.013381 -1.265430
+Chicago Persistence     Period Night      211 2.867796 3.609068 -1.013587
+Chicago Persistence    Weather Rainy      427 3.008135 3.818946 -1.146185
+

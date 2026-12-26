@@ -1,0 +1,174 @@
+================================================================================
+PROJECT B RESULTS (loco_generalization.py)
+================================================================================
+
+--------------------------------------------------------------------------------
+FILE: loco_metrics.csv
+PATH: /kaggle/working/project_weather/loco/results/loco_metrics.csv
+--------------------------------------------------------------------------------
+  Run_ID  Fold   Source_Cities Target_City  Horizon    Strategy FewShot_Budget Selected_Model  Ridge_Val_RMSE  MLP_Val_RMSE      MAE     RMSE        R2  Conformal_Q  PICP_90  MPIW_90  Pinball_90  n_train  n_cal  n_test  n_adapt
+c4034c2a     1 Phoenix+Houston     Chicago        1 Target-only           none          Ridge        2.560034      4.900373 2.122679 2.645279 -0.029730     4.355873 0.889930 8.711747    0.275786     2159    719     427      NaN
+c4034c2a     1 Phoenix+Houston     Chicago        1 Source-only           none          Ridge        2.773315      4.614528 2.106977 2.642374 -0.027469     4.557777 0.901639 9.115554    0.277024     4318   1438     427      NaN
+c4034c2a     1 Phoenix+Houston     Chicago        1    Few-shot             5%          Ridge        2.771172      4.746066 2.105613 2.643396 -0.028264     4.173028 0.873536 8.346057    0.280148     4425    719     427    107.0
+c4034c2a     1 Phoenix+Houston     Chicago        1    Few-shot            10%          Ridge        2.771321      4.530675 2.103871 2.641964 -0.027150     4.163587 0.873536 8.327174    0.279999     4533    719     427    215.0
+c4034c2a     1 Phoenix+Houston     Chicago        1    Few-shot            20%          Ridge        2.771158      3.991080 2.101559 2.641065 -0.026451     4.190948 0.873536 8.381896    0.279524     4749    719     427    431.0
+c4034c2a     1 Phoenix+Houston     Chicago        1    Baseline           none    Persistence             NaN           NaN 3.008135 3.818946 -1.146185          NaN      NaN      NaN         NaN        0      0     427      NaN
+c4034c2a     1 Phoenix+Houston     Chicago        1    Baseline           none  SeasonalNaive             NaN           NaN 3.089600 3.856554 -1.188664          NaN      NaN      NaN         NaN        0      0     427      NaN
+c4034c2a     1 Phoenix+Houston     Chicago        6 Target-only           none          Ridge        2.553014      4.861071 2.148607 2.691517 -0.065899     4.326615 0.888626 8.653230    0.283590     2154    714     422      NaN
+c4034c2a     1 Phoenix+Houston     Chicago        6 Source-only           none          Ridge        2.764971      4.922590 2.097510 2.637852 -0.023817     4.538286 0.900474 9.076571    0.276582     4308   1428     422      NaN
+c4034c2a     1 Phoenix+Houston     Chicago        6    Few-shot             5%          Ridge        2.763288      4.489868 2.096686 2.637242 -0.023344     4.250550 0.879147 8.501100    0.277996     4415    714     422    107.0
+c4034c2a     1 Phoenix+Houston     Chicago        6    Few-shot            10%          Ridge        2.763039      4.660055 2.096059 2.636177 -0.022518     4.285105 0.888626 8.570210    0.277295     4523    714     422    215.0
+c4034c2a     1 Phoenix+Houston     Chicago        6    Few-shot            20%          Ridge        2.762467      4.073174 2.098343 2.637569 -0.023597     4.264472 0.881517 8.528944    0.277446     4738    714     422    430.0
+c4034c2a     1 Phoenix+Houston     Chicago        6    Baseline           none    Persistence             NaN           NaN 2.761534 3.539672 -0.843519          NaN      NaN      NaN         NaN        0      0     422      NaN
+c4034c2a     1 Phoenix+Houston     Chicago        6    Baseline           none  SeasonalNaive             NaN           NaN 3.105442 3.872682 -1.206710          NaN      NaN      NaN         NaN        0      0     422      NaN
+c4034c2a     1 Phoenix+Houston     Chicago       24 Target-only           none          Ridge        2.569561      4.702678 2.129712 2.666102 -0.073206     4.242517 0.886139 8.485033    0.278851     2136    696     404      NaN
+c4034c2a     1 Phoenix+Houston     Chicago       24 Source-only           none          Ridge        2.783068      4.520502 2.105951 2.625636 -0.040875     4.560818 0.918317 9.121635    0.276721     4272   1392     404      NaN
+c4034c2a     1 Phoenix+Houston     Chicago       24    Few-shot             5%          Ridge        2.782936      4.814842 2.105416 2.624161 -0.039706     4.210566 0.891089 8.421133    0.275960     4378    696     404    106.0
+c4034c2a     1 Phoenix+Houston     Chicago       24    Few-shot            10%          Ridge        2.784691      3.991095 2.106589 2.624221 -0.039754     4.222507 0.891089 8.445014    0.275764     4485    696     404    213.0
+c4034c2a     1 Phoenix+Houston     Chicago       24    Few-shot            20%          Ridge        2.784277      4.362038 2.107293 2.624819 -0.040228     4.226174 0.891089 8.452348    0.275705     4699    696     404    427.0
+c4034c2a     1 Phoenix+Houston     Chicago       24    Baseline           none    Persistence             NaN           NaN 3.105439 3.874367 -1.266372          NaN      NaN      NaN         NaN        0      0     404      NaN
+c4034c2a     1 Phoenix+Houston     Chicago       24    Baseline           none  SeasonalNaive             NaN           NaN 3.105439 3.874367 -1.266372          NaN      NaN      NaN         NaN        0      0     404      NaN
+c4034c2a     2 Houston+Chicago     Phoenix        1 Target-only           none          Ridge        2.797372      5.574276 2.211912 2.762745 -0.040076     4.558125 0.894614 9.116250    0.280464     2159    719     427      NaN
+c4034c2a     2 Houston+Chicago     Phoenix        1 Source-only           none          Ridge        2.646907      4.310427 2.192266 2.738216 -0.021689     4.346008 0.873536 8.692016    0.282187     4318   1438     427      NaN
+c4034c2a     2 Houston+Chicago     Phoenix        1    Few-shot             5%          Ridge        2.652059      3.701316 2.185261 2.761889 -0.039431     4.497265 0.896956 8.994531    0.283974     4425    719     427    107.0
+c4034c2a     2 Houston+Chicago     Phoenix        1    Few-shot            10%          Ridge        2.655761      3.695461 2.191709 2.765873 -0.042432     4.499984 0.894614 8.999968    0.283700     4533    719     427    215.0
+c4034c2a     2 Houston+Chicago     Phoenix        1    Few-shot            20%          Ridge        2.657941      3.764171 2.192632 2.759434 -0.037584     4.550099 0.903981 9.100199    0.281544     4749    719     427    431.0
+c4034c2a     2 Houston+Chicago     Phoenix        1    Baseline           none    Persistence             NaN           NaN 2.988071 3.708148 -0.873689          NaN      NaN      NaN         NaN        0      0     427      NaN
+c4034c2a     2 Houston+Chicago     Phoenix        1    Baseline           none  SeasonalNaive             NaN           NaN 3.224758 3.997711 -1.177741          NaN      NaN      NaN         NaN        0      0     427      NaN
+c4034c2a     2 Houston+Chicago     Phoenix        6 Target-only           none          Ridge        2.803042      4.550647 2.283609 2.832235 -0.084307     4.593691 0.893365 9.187382    0.287298     2154    714     422      NaN
+c4034c2a     2 Houston+Chicago     Phoenix        6 Source-only           none          Ridge        2.640471      3.992784 2.199248 2.743852 -0.017689     4.361378 0.872038 8.722755    0.281902     4308   1428     422      NaN
+c4034c2a     2 Houston+Chicago     Phoenix        6    Few-shot             5%          Ridge        2.646731      3.759072 2.202013 2.763982 -0.032676     4.520200 0.900474 9.040400    0.283123     4415    714     422    107.0
+c4034c2a     2 Houston+Chicago     Phoenix        6    Few-shot            10%          Ridge        2.650817      3.851185 2.211648 2.772755 -0.039242     4.541256 0.900474 9.082512    0.283566     4523    714     422    215.0
+c4034c2a     2 Houston+Chicago     Phoenix        6    Few-shot            20%          Ridge        2.656422      3.236746 2.224056 2.779869 -0.044582     4.585760 0.902844 9.171519    0.283020     4738    714     422    430.0
+c4034c2a     2 Houston+Chicago     Phoenix        6    Baseline           none    Persistence             NaN           NaN 3.222020 3.938763 -1.097072          NaN      NaN      NaN         NaN        0      0     422      NaN
+c4034c2a     2 Houston+Chicago     Phoenix        6    Baseline           none  SeasonalNaive             NaN           NaN 3.242831 4.012970 -1.176835          NaN      NaN      NaN         NaN        0      0     422      NaN
+c4034c2a     2 Houston+Chicago     Phoenix       24 Target-only           none          Ridge        2.898856      4.410407 2.495407 3.042161 -0.257444     4.585004 0.883663 9.170007    0.306641     2136    696     404      NaN
+c4034c2a     2 Houston+Chicago     Phoenix       24 Source-only           none          Ridge        2.656953      3.913615 2.215745 2.759169 -0.034382     4.406410 0.881188 8.812819    0.283340     4272   1392     404      NaN
+c4034c2a     2 Houston+Chicago     Phoenix       24    Few-shot             5%          Ridge        2.661754      3.957857 2.179731 2.771088 -0.043338     4.530075 0.883663 9.060149    0.289051     4378    696     404    106.0
+c4034c2a     2 Houston+Chicago     Phoenix       24    Few-shot            10%          Ridge        2.665892      4.159572 2.183014 2.776118 -0.047129     4.532871 0.878713 9.065742    0.289743     4485    696     404    213.0
+c4034c2a     2 Houston+Chicago     Phoenix       24    Few-shot            20%          Ridge        2.670757      4.009876 2.188327 2.777459 -0.048141     4.481509 0.873762 8.963018    0.289795     4699    696     404    427.0
+c4034c2a     2 Houston+Chicago     Phoenix       24    Baseline           none    Persistence             NaN           NaN 3.220937 3.982167 -1.154583          NaN      NaN      NaN         NaN        0      0     404      NaN
+c4034c2a     2 Houston+Chicago     Phoenix       24    Baseline           none  SeasonalNaive             NaN           NaN 3.220937 3.982167 -1.154583          NaN      NaN      NaN         NaN        0      0     404      NaN
+c4034c2a     3 Phoenix+Chicago     Houston        1 Target-only           none          Ridge        2.747359      5.109034 2.149488 2.671698  0.002600     4.436752 0.889930 8.873504    0.262999     2159    719     427      NaN
+c4034c2a     3 Phoenix+Chicago     Houston        1 Source-only           none          Ridge        2.680654      3.854577 2.166222 2.678996 -0.002856     4.442808 0.894614 8.885616    0.267146     4318   1438     427      NaN
+c4034c2a     3 Phoenix+Chicago     Houston        1    Few-shot             5%          Ridge        2.678991      3.760797 2.163408 2.679730 -0.003406     4.647121 0.911007 9.294243    0.267572     4425    719     427    107.0
+c4034c2a     3 Phoenix+Chicago     Houston        1    Few-shot            10%          Ridge        2.678403      3.928915 2.163849 2.676951 -0.001326     4.654465 0.918033 9.308930    0.267549     4533    719     427    215.0
+c4034c2a     3 Phoenix+Chicago     Houston        1    Few-shot            20%          Ridge        2.676146      3.742358 2.164243 2.676613 -0.001073     4.659331 0.915691 9.318661    0.267542     4749    719     427    431.0
+c4034c2a     3 Phoenix+Chicago     Houston        1    Baseline           none    Persistence             NaN           NaN 3.092130 3.847693 -1.068690          NaN      NaN      NaN         NaN        0      0     427      NaN
+c4034c2a     3 Phoenix+Chicago     Houston        1    Baseline           none  SeasonalNaive             NaN           NaN 2.908190 3.613364 -0.824391          NaN      NaN      NaN         NaN        0      0     427      NaN
+c4034c2a     3 Phoenix+Chicago     Houston        6 Target-only           none          Ridge        2.733120      4.724760 2.153334 2.679566 -0.000319     4.453862 0.893365 8.907724    0.265592     2154    714     422      NaN
+c4034c2a     3 Phoenix+Chicago     Houston        6 Source-only           none          Ridge        2.662285      4.526087 2.187664 2.706980 -0.020892     4.404061 0.886256 8.808123    0.268737     4308   1428     422      NaN
+c4034c2a     3 Phoenix+Chicago     Houston        6    Few-shot             5%          Ridge        2.664839      4.449772 2.187547 2.712045 -0.024716     4.600309 0.909953 9.200618    0.269783     4415    714     422    107.0
+c4034c2a     3 Phoenix+Chicago     Houston        6    Few-shot            10%          Ridge        2.663800      3.609499 2.184297 2.705384 -0.019689     4.598368 0.909953 9.196737    0.268965     4523    714     422    215.0
+c4034c2a     3 Phoenix+Chicago     Houston        6    Few-shot            20%          Ridge        2.663440      3.932009 2.184238 2.705194 -0.019545     4.537680 0.900474 9.075359    0.268806     4738    714     422    430.0
+c4034c2a     3 Phoenix+Chicago     Houston        6    Baseline           none    Persistence             NaN           NaN 2.954744 3.700417 -0.907705          NaN      NaN      NaN         NaN        0      0     422      NaN
+c4034c2a     3 Phoenix+Chicago     Houston        6    Baseline           none  SeasonalNaive             NaN           NaN 2.912943 3.621348 -0.827049          NaN      NaN      NaN         NaN        0      0     422      NaN
+c4034c2a     3 Phoenix+Chicago     Houston       24 Target-only           none          Ridge        2.752406      4.996688 2.175704 2.706474 -0.012517     4.481205 0.903465 8.962409    0.268075     2136    696     404      NaN
+c4034c2a     3 Phoenix+Chicago     Houston       24 Source-only           none          Ridge        2.681161      3.824383 2.166054 2.723423 -0.025238     4.383315 0.886139 8.766630    0.276348     4272   1392     404      NaN
+c4034c2a     3 Phoenix+Chicago     Houston       24    Few-shot             5%          Ridge        2.684611      4.207454 2.171687 2.732938 -0.032414     4.617282 0.910891 9.234563    0.277941     4378    696     404    106.0
+c4034c2a     3 Phoenix+Chicago     Houston       24    Few-shot            10%          Ridge        2.682680      3.847181 2.167269 2.726115 -0.027266     4.577644 0.908416 9.155288    0.276705     4485    696     404    213.0
+c4034c2a     3 Phoenix+Chicago     Houston       24    Few-shot            20%          Ridge        2.683731      3.832861 2.170042 2.730516 -0.030586     4.594021 0.905941 9.188042    0.277496     4699    696     404    427.0
+c4034c2a     3 Phoenix+Chicago     Houston       24    Baseline           none    Persistence             NaN           NaN 2.917264 3.631944 -0.823361          NaN      NaN      NaN         NaN        0      0     404      NaN
+c4034c2a     3 Phoenix+Chicago     Houston       24    Baseline           none  SeasonalNaive             NaN           NaN 2.917264 3.631944 -0.823361          NaN      NaN      NaN         NaN        0      0     404      NaN
+
+
+--------------------------------------------------------------------------------
+FILE: transfer_comparison.csv
+PATH: /kaggle/working/project_weather/loco/results/transfer_comparison.csv
+--------------------------------------------------------------------------------
+  Run_ID  Fold Target_City  Horizon  TargetOnly_RMSE  TargetOnly_PICP90  SourceOnly_RMSE  SourceOnly_PICP90  FewShot20_RMSE  FewShot20_PICP90  Persistence_RMSE  Persistence_PICP90  SeasonalNaive_RMSE  SeasonalNaive_PICP90  Transfer_Gap_RMSE  Transfer_Gap_PICP
+c4034c2a     1     Chicago        1         2.645279           0.889930         2.642374           0.901639        2.641065          0.873536          3.818946                 NaN            3.856554                   NaN          -0.002905           0.011710
+c4034c2a     1     Chicago        6         2.691517           0.888626         2.637852           0.900474        2.637569          0.881517          3.539672                 NaN            3.872682                   NaN          -0.053666           0.011848
+c4034c2a     1     Chicago       24         2.666102           0.886139         2.625636           0.918317        2.624819          0.891089          3.874367                 NaN            3.874367                   NaN          -0.040466           0.032178
+c4034c2a     2     Phoenix        1         2.762745           0.894614         2.738216           0.873536        2.759434          0.903981          3.708148                 NaN            3.997711                   NaN          -0.024529          -0.021077
+c4034c2a     2     Phoenix        6         2.832235           0.893365         2.743852           0.872038        2.779869          0.902844          3.938763                 NaN            4.012970                   NaN          -0.088383          -0.021327
+c4034c2a     2     Phoenix       24         3.042161           0.883663         2.759169           0.881188        2.777459          0.873762          3.982167                 NaN            3.982167                   NaN          -0.282992          -0.002475
+c4034c2a     3     Houston        1         2.671698           0.889930         2.678996           0.894614        2.676613          0.915691          3.847693                 NaN            3.613364                   NaN           0.007298           0.004684
+c4034c2a     3     Houston        6         2.679566           0.893365         2.706980           0.886256        2.705194          0.900474          3.700417                 NaN            3.621348                   NaN           0.027414          -0.007109
+c4034c2a     3     Houston       24         2.706474           0.903465         2.723423           0.886139        2.730516          0.905941          3.631944                 NaN            3.631944                   NaN           0.016949          -0.017327
+
+
+--------------------------------------------------------------------------------
+FILE: loco_macro_summary.csv
+PATH: /kaggle/working/project_weather/loco/results/loco_macro_summary.csv
+--------------------------------------------------------------------------------
+  Run_ID  Horizon  Persistence_RMSE_Mean  Persistence_RMSE_Std  SeasonalNaive_RMSE_Mean  SeasonalNaive_RMSE_Std  TargetOnly_RMSE_Mean  TargetOnly_RMSE_Std  SourceOnly_RMSE_Mean  SourceOnly_RMSE_Std  FewShot20_RMSE_Mean  FewShot20_RMSE_Std  TargetOnly_PICP90_Mean  TargetOnly_PICP90_Std  SourceOnly_PICP90_Mean  SourceOnly_PICP90_Std  FewShot20_PICP90_Mean  FewShot20_PICP90_Std  Transfer_Gap_RMSE_Mean  Transfer_Gap_RMSE_Std  Transfer_Gap_PICP_Mean  Transfer_Gap_PICP_Std
+c4034c2a        1               3.791595              0.073683                 3.822543                0.194418              2.693241             0.061625              2.686529             0.048363             2.692370            0.060738                0.891491               0.002704                0.889930               0.014625               0.897736              0.021760               -0.006712               0.016252               -0.001561               0.017263
+c4034c2a        6               3.726284              0.200799                 3.835666                0.198417              2.734439             0.084904              2.696228             0.053812             2.707544            0.071179                0.891785               0.002736                0.886256               0.014218               0.894945              0.011689               -0.038212               0.059425               -0.005529               0.016644
+c4034c2a       24               3.829492              0.179372                 3.829492                0.179372              2.804912             0.206453              2.702743             0.069127             2.710931            0.078182                0.891089               0.010789                0.895215               0.020160               0.890264              0.016105               -0.102169               0.159207                0.004125               0.025404
+
+
+--------------------------------------------------------------------------------
+FILE: fewshot_curve.csv
+PATH: /kaggle/working/project_weather/loco/results/fewshot_curve.csv
+--------------------------------------------------------------------------------
+  Run_ID  Fold   Source_Cities Target_City  Horizon Strategy FewShot_Budget Selected_Model  Ridge_Val_RMSE  MLP_Val_RMSE      MAE     RMSE        R2  Conformal_Q  PICP_90  MPIW_90  Pinball_90  n_train  n_cal  n_test  n_adapt
+c4034c2a     1 Phoenix+Houston     Chicago        1 Few-shot             5%          Ridge        2.771172      4.746066 2.105613 2.643396 -0.028264     4.173028 0.873536 8.346057    0.280148     4425    719     427    107.0
+c4034c2a     1 Phoenix+Houston     Chicago        1 Few-shot            10%          Ridge        2.771321      4.530675 2.103871 2.641964 -0.027150     4.163587 0.873536 8.327174    0.279999     4533    719     427    215.0
+c4034c2a     1 Phoenix+Houston     Chicago        1 Few-shot            20%          Ridge        2.771158      3.991080 2.101559 2.641065 -0.026451     4.190948 0.873536 8.381896    0.279524     4749    719     427    431.0
+c4034c2a     1 Phoenix+Houston     Chicago        6 Few-shot             5%          Ridge        2.763288      4.489868 2.096686 2.637242 -0.023344     4.250550 0.879147 8.501100    0.277996     4415    714     422    107.0
+c4034c2a     1 Phoenix+Houston     Chicago        6 Few-shot            10%          Ridge        2.763039      4.660055 2.096059 2.636177 -0.022518     4.285105 0.888626 8.570210    0.277295     4523    714     422    215.0
+c4034c2a     1 Phoenix+Houston     Chicago        6 Few-shot            20%          Ridge        2.762467      4.073174 2.098343 2.637569 -0.023597     4.264472 0.881517 8.528944    0.277446     4738    714     422    430.0
+c4034c2a     1 Phoenix+Houston     Chicago       24 Few-shot             5%          Ridge        2.782936      4.814842 2.105416 2.624161 -0.039706     4.210566 0.891089 8.421133    0.275960     4378    696     404    106.0
+c4034c2a     1 Phoenix+Houston     Chicago       24 Few-shot            10%          Ridge        2.784691      3.991095 2.106589 2.624221 -0.039754     4.222507 0.891089 8.445014    0.275764     4485    696     404    213.0
+c4034c2a     1 Phoenix+Houston     Chicago       24 Few-shot            20%          Ridge        2.784277      4.362038 2.107293 2.624819 -0.040228     4.226174 0.891089 8.452348    0.275705     4699    696     404    427.0
+c4034c2a     2 Houston+Chicago     Phoenix        1 Few-shot             5%          Ridge        2.652059      3.701316 2.185261 2.761889 -0.039431     4.497265 0.896956 8.994531    0.283974     4425    719     427    107.0
+c4034c2a     2 Houston+Chicago     Phoenix        1 Few-shot            10%          Ridge        2.655761      3.695461 2.191709 2.765873 -0.042432     4.499984 0.894614 8.999968    0.283700     4533    719     427    215.0
+c4034c2a     2 Houston+Chicago     Phoenix        1 Few-shot            20%          Ridge        2.657941      3.764171 2.192632 2.759434 -0.037584     4.550099 0.903981 9.100199    0.281544     4749    719     427    431.0
+c4034c2a     2 Houston+Chicago     Phoenix        6 Few-shot             5%          Ridge        2.646731      3.759072 2.202013 2.763982 -0.032676     4.520200 0.900474 9.040400    0.283123     4415    714     422    107.0
+c4034c2a     2 Houston+Chicago     Phoenix        6 Few-shot            10%          Ridge        2.650817      3.851185 2.211648 2.772755 -0.039242     4.541256 0.900474 9.082512    0.283566     4523    714     422    215.0
+c4034c2a     2 Houston+Chicago     Phoenix        6 Few-shot            20%          Ridge        2.656422      3.236746 2.224056 2.779869 -0.044582     4.585760 0.902844 9.171519    0.283020     4738    714     422    430.0
+c4034c2a     2 Houston+Chicago     Phoenix       24 Few-shot             5%          Ridge        2.661754      3.957857 2.179731 2.771088 -0.043338     4.530075 0.883663 9.060149    0.289051     4378    696     404    106.0
+c4034c2a     2 Houston+Chicago     Phoenix       24 Few-shot            10%          Ridge        2.665892      4.159572 2.183014 2.776118 -0.047129     4.532871 0.878713 9.065742    0.289743     4485    696     404    213.0
+c4034c2a     2 Houston+Chicago     Phoenix       24 Few-shot            20%          Ridge        2.670757      4.009876 2.188327 2.777459 -0.048141     4.481509 0.873762 8.963018    0.289795     4699    696     404    427.0
+c4034c2a     3 Phoenix+Chicago     Houston        1 Few-shot             5%          Ridge        2.678991      3.760797 2.163408 2.679730 -0.003406     4.647121 0.911007 9.294243    0.267572     4425    719     427    107.0
+c4034c2a     3 Phoenix+Chicago     Houston        1 Few-shot            10%          Ridge        2.678403      3.928915 2.163849 2.676951 -0.001326     4.654465 0.918033 9.308930    0.267549     4533    719     427    215.0
+c4034c2a     3 Phoenix+Chicago     Houston        1 Few-shot            20%          Ridge        2.676146      3.742358 2.164243 2.676613 -0.001073     4.659331 0.915691 9.318661    0.267542     4749    719     427    431.0
+c4034c2a     3 Phoenix+Chicago     Houston        6 Few-shot             5%          Ridge        2.664839      4.449772 2.187547 2.712045 -0.024716     4.600309 0.909953 9.200618    0.269783     4415    714     422    107.0
+c4034c2a     3 Phoenix+Chicago     Houston        6 Few-shot            10%          Ridge        2.663800      3.609499 2.184297 2.705384 -0.019689     4.598368 0.909953 9.196737    0.268965     4523    714     422    215.0
+c4034c2a     3 Phoenix+Chicago     Houston        6 Few-shot            20%          Ridge        2.663440      3.932009 2.184238 2.705194 -0.019545     4.537680 0.900474 9.075359    0.268806     4738    714     422    430.0
+c4034c2a     3 Phoenix+Chicago     Houston       24 Few-shot             5%          Ridge        2.684611      4.207454 2.171687 2.732938 -0.032414     4.617282 0.910891 9.234563    0.277941     4378    696     404    106.0
+c4034c2a     3 Phoenix+Chicago     Houston       24 Few-shot            10%          Ridge        2.682680      3.847181 2.167269 2.726115 -0.027266     4.577644 0.908416 9.155288    0.276705     4485    696     404    213.0
+c4034c2a     3 Phoenix+Chicago     Houston       24 Few-shot            20%          Ridge        2.683731      3.832861 2.170042 2.730516 -0.030586     4.594021 0.905941 9.188042    0.277496     4699    696     404    427.0
+
+
+--------------------------------------------------------------------------------
+FILE: distribution_shift.csv
+PATH: /kaggle/working/project_weather/loco/results/distribution_shift.csv
+--------------------------------------------------------------------------------
+  Run_ID  Fold Target_City  Horizon   Mean_L2   Std_L2  Wasserstein_Mean  SourceOnly_RMSE  TargetOnly_RMSE  RMSE_Degradation
+c4034c2a     1     Chicago        1  1.771384 1.516238          0.281843         2.642374         2.645279         -0.002905
+c4034c2a     1     Chicago        6  1.773551 1.516815          0.282103         2.637852         2.691517         -0.053666
+c4034c2a     1     Chicago       24  1.778549 1.518807          0.282654         2.625636         2.666102         -0.040466
+c4034c2a     2     Phoenix        1 10.656536 5.864935          1.286531         2.738216         2.762745         -0.024529
+c4034c2a     2     Phoenix        6 10.681935 5.857041          1.289643         2.743852         2.832235         -0.088383
+c4034c2a     2     Phoenix       24 10.771505 5.822061          1.301170         2.759169         3.042161         -0.282992
+c4034c2a     3     Houston        1  1.708002 1.524533          0.270514         2.678996         2.671698          0.007298
+c4034c2a     3     Houston        6  1.711915 1.525393          0.271529         2.706980         2.679566          0.027414
+c4034c2a     3     Houston       24  1.731304 1.528007          0.275523         2.723423         2.706474          0.016949
+
+
+--------------------------------------------------------------------------------
+FILE: transfer_bootstrap.csv
+PATH: /kaggle/working/project_weather/loco/results/transfer_bootstrap.csv
+--------------------------------------------------------------------------------
+  Run_ID  Fold Target_City  Horizon                  Comparison  Delta_RMSE    CI_Low   CI_High
+c4034c2a     1     Chicago        1 SourceOnly_minus_TargetOnly   -0.002905 -0.069097  0.039219
+c4034c2a     1     Chicago        1  FewShot20_minus_SourceOnly   -0.001310 -0.004709  0.003620
+c4034c2a     1     Chicago        6 SourceOnly_minus_TargetOnly   -0.053666 -0.123674  0.008901
+c4034c2a     1     Chicago        6  FewShot20_minus_SourceOnly   -0.000283 -0.007021  0.007068
+c4034c2a     1     Chicago       24 SourceOnly_minus_TargetOnly   -0.040466 -0.119925  0.057163
+c4034c2a     1     Chicago       24  FewShot20_minus_SourceOnly   -0.000817 -0.010990  0.008688
+c4034c2a     2     Phoenix        1 SourceOnly_minus_TargetOnly   -0.024529 -0.064754  0.015141
+c4034c2a     2     Phoenix        1  FewShot20_minus_SourceOnly    0.021218 -0.010355  0.052820
+c4034c2a     2     Phoenix        6 SourceOnly_minus_TargetOnly   -0.088383 -0.129183 -0.046212
+c4034c2a     2     Phoenix        6  FewShot20_minus_SourceOnly    0.036017 -0.000972  0.065652
+c4034c2a     2     Phoenix       24 SourceOnly_minus_TargetOnly   -0.282992 -0.397411 -0.174975
+c4034c2a     2     Phoenix       24  FewShot20_minus_SourceOnly    0.018290 -0.036610  0.075768
+c4034c2a     3     Houston        1 SourceOnly_minus_TargetOnly    0.007298 -0.019882  0.034291
+c4034c2a     3     Houston        1  FewShot20_minus_SourceOnly   -0.002384 -0.008257  0.004034
+c4034c2a     3     Houston        6 SourceOnly_minus_TargetOnly    0.027414 -0.019520  0.082484
+c4034c2a     3     Houston        6  FewShot20_minus_SourceOnly   -0.001786 -0.008079  0.004700
+c4034c2a     3     Houston       24 SourceOnly_minus_TargetOnly    0.016949 -0.028033  0.076816
+c4034c2a     3     Houston       24  FewShot20_minus_SourceOnly    0.007093 -0.000931  0.016728
+
